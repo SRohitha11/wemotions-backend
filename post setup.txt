@@ -1,0 +1,4 @@
+postgres   SriRama@11(passWord)
+port 5432
+locale DEFAULT
+PEM pass Phrase :ShivaParvathi11
